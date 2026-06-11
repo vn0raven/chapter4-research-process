@@ -1,0 +1,12 @@
+column_name,dtype,non_null_count,missing_count,unique_values
+actual_label,object,6150,0,2
+ai_confidence_score,float64,6150,0,4235
+predicted_label,object,6150,0,2
+detector_name,object,6150,0,7
+native_speaker_status,object,6150,0,3
+text_type,object,6150,0,10
+text_model,object,6150,0,3
+document_id,int64,6150,0,926
+prompt_type,object,6150,0,6
+correct,bool,6150,0,2
+error_type,object,6150,0,4

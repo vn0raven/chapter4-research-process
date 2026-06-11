@@ -1,0 +1,73 @@
+Table 4.4a. Chi-square Test Results
+                          Variables_Tested       Statistic p_value  Decision
+  Detector type and prediction correctness   χ²(6) = 29.82  < .001 Reject H0
+              Detector type and error type χ²(18) = 238.31  < .001 Reject H0
+ Native speaker status and predicted label χ²(1) = 1070.26  < .001 Reject H0
+  AI model type and prediction correctness  χ²(1) = 130.07  < .001 Reject H0
+
+
+Table 4.4b. t-Test Results for AI Confidence Scores
+                          Comparison GPT_3_Mean GPT_4_Mean t_value      df p_value  Decision
+ GPT-3 vs GPT-4 AI confidence scores     0.4263     0.2518   11.89 2667.71  < .001 Reject H0
+
+
+Table 4.4c. ANOVA Results for AI Confidence Scores by Detector
+                       Variable_Tested df_between df_within F_value p_value  Decision
+ Detector type and AI confidence score          6      6143   40.23  < .001 Reject H0
+
+
+Table 4.4d. Tukey HSD Post-hoc Comparisons for AI Confidence Scores
+              Comparison Mean_Difference Lower_CI Upper_CI Adjusted_p_value        Decision
+       GPTZero-Crossplag         -0.0648  -0.1189  -0.0108           0.0075     Significant
+      HFOpenAI-Crossplag          0.0158  -0.0383   0.0698           0.9783 Not significant
+ OriginalityAI-Crossplag          0.1368   0.0827   0.1909           < .001     Significant
+          Quil-Crossplag          0.1404   0.0839   0.1969           < .001     Significant
+       Sapling-Crossplag          0.1370   0.0804   0.1935           < .001     Significant
+       ZeroGPT-Crossplag         -0.0045  -0.0585   0.0496           1.0000 Not significant
+        HFOpenAI-GPTZero          0.0806   0.0265   0.1347           < .001     Significant
+   OriginalityAI-GPTZero          0.2016   0.1476   0.2557           < .001     Significant
+            Quil-GPTZero          0.2052   0.1487   0.2618           < .001     Significant
+         Sapling-GPTZero          0.2018   0.1452   0.2583           < .001     Significant
+         ZeroGPT-GPTZero          0.0604   0.0063   0.1144           0.0173     Significant
+  OriginalityAI-HFOpenAI          0.1210   0.0670   0.1751           < .001     Significant
+           Quil-HFOpenAI          0.1246   0.0681   0.1812           < .001     Significant
+        Sapling-HFOpenAI          0.1212   0.0647   0.1777           < .001     Significant
+        ZeroGPT-HFOpenAI         -0.0202  -0.0743   0.0339           0.9274 Not significant
+      Quil-OriginalityAI          0.0036  -0.0530   0.0601           1.0000 Not significant
+   Sapling-OriginalityAI          0.0002  -0.0564   0.0567           1.0000 Not significant
+   ZeroGPT-OriginalityAI         -0.1413  -0.1953  -0.0872           < .001     Significant
+            Sapling-Quil         -0.0034  -0.0623   0.0555           1.0000 Not significant
+            ZeroGPT-Quil         -0.1449  -0.2014  -0.0883           < .001     Significant
+         ZeroGPT-Sapling         -0.1414  -0.1980  -0.0849           < .001     Significant
+
+
+Table 4.4d. Significant Tukey HSD Post-hoc Comparisons Only
+              Comparison Mean_Difference Lower_CI Upper_CI Adjusted_p_value    Decision
+       GPTZero-Crossplag         -0.0648  -0.1189  -0.0108           0.0075 Significant
+ OriginalityAI-Crossplag          0.1368   0.0827   0.1909           < .001 Significant
+          Quil-Crossplag          0.1404   0.0839   0.1969           < .001 Significant
+       Sapling-Crossplag          0.1370   0.0804   0.1935           < .001 Significant
+        HFOpenAI-GPTZero          0.0806   0.0265   0.1347           < .001 Significant
+   OriginalityAI-GPTZero          0.2016   0.1476   0.2557           < .001 Significant
+            Quil-GPTZero          0.2052   0.1487   0.2618           < .001 Significant
+         Sapling-GPTZero          0.2018   0.1452   0.2583           < .001 Significant
+         ZeroGPT-GPTZero          0.0604   0.0063   0.1144           0.0173 Significant
+  OriginalityAI-HFOpenAI          0.1210   0.0670   0.1751           < .001 Significant
+           Quil-HFOpenAI          0.1246   0.0681   0.1812           < .001 Significant
+        Sapling-HFOpenAI          0.1212   0.0647   0.1777           < .001 Significant
+   ZeroGPT-OriginalityAI         -0.1413  -0.1953  -0.0872           < .001 Significant
+            ZeroGPT-Quil         -0.1449  -0.2014  -0.0883           < .001 Significant
+         ZeroGPT-Sapling         -0.1414  -0.1980  -0.0849           < .001 Significant
+
+
+Table 4.5a. Logistic Regression Model for Correct Classification
+               Predictor Coefficient Odds_Ratio CI_95_for_OR p_value        Decision
+     AI confidence score      2.2704       9.68   8.16-11.50  < .001     Significant
+       Detector: GPTZero      0.0832       1.09    0.86-1.37  0.4814 Not significant
+      Detector: HFOpenAI      0.0352       1.04    0.82-1.31  0.7656 Not significant
+ Detector: OriginalityAI      0.2107       1.23    0.98-1.56  0.0739 Not significant
+          Detector: Quil     -0.1051       0.90    0.71-1.15  0.3967 Not significant
+       Detector: Sapling      0.0300       1.03    0.81-1.32  0.8098 Not significant
+       Detector: ZeroGPT      0.0976       1.10    0.88-1.39  0.4062 Not significant
+       Text model: GPT-4     -0.5420       0.58    0.50-0.68  < .001     Significant
+       Text model: Human      2.5657      13.01  10.94-15.47  < .001     Significant

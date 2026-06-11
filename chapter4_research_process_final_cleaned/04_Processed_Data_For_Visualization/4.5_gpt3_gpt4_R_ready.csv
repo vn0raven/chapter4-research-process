@@ -1,0 +1,5 @@
+text_model,Metric,Percentage
+GPT3,Accuracy,42.43
+GPT4,Accuracy,24.47
+GPT3,Mean AI Confidence Score,42.63
+GPT4,Mean AI Confidence Score,25.18

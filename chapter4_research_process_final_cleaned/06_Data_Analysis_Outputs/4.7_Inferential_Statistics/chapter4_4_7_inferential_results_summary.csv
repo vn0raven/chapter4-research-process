@@ -1,0 +1,8 @@
+"Test","Variables_Tested","Statistic","P_Value","Effect_Size","Decision"
+"Chi-square test","Detector type x Prediction correctness","χ²(6) = 29.82","< .001","Cramer's V = 0.07","Reject H0"
+"Chi-square test","Detector type x Error type","χ²(18) = 238.31","< .001","Cramer's V = 0.114","Reject H0"
+"Chi-square test","Native speaker status x Predicted label","χ²(1) = 1070.26","< .001","Cramer's V = 0.659","Reject H0"
+"Chi-square test","AI model type x Prediction correctness","χ²(1) = 130.07","< .001","Cramer's V = 0.188","Reject H0"
+"Independent samples t-test","GPT-3 vs GPT-4 AI confidence score","t = 11.89","< .001","","Reject H0"
+"One-way ANOVA","Detector type x AI confidence score","F(6, 6143) = 40.23","< .001","","Reject H0"
+"Binary logistic regression","Correctness predicted by confidence score, detector type, and text model","Model coefficients and odds ratios exported separately","See logistic regression CSV","Odds Ratio","Significant predictors identified"

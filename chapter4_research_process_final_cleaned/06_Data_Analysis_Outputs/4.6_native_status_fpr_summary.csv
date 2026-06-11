@@ -1,0 +1,3 @@
+native_speaker_status,Total_Human_Texts,False_Positives,True_Negatives,False Positive Rate,False Positive Rate (%),Native Speaker Status
+No,630,388,242,0.6159,61.59,Non-Native English Writer
+Yes,1831,59,1772,0.0322,3.22,Native English Writer

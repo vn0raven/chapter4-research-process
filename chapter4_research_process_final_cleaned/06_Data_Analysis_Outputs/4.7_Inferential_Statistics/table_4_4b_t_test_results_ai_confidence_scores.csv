@@ -1,0 +1,2 @@
+"Comparison","GPT_3_Mean","GPT_4_Mean","t_value","df","p_value","Decision"
+"GPT-3 vs GPT-4 AI confidence scores","0.4263","0.2518","11.89","2667.71","< .001","Reject H0"

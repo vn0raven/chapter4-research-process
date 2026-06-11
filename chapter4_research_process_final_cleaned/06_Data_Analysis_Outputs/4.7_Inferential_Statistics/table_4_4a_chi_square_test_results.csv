@@ -1,0 +1,5 @@
+"Variables_Tested","Statistic","p_value","Decision"
+"Detector type and prediction correctness","χ²(6) = 29.82","< .001","Reject H0"
+"Detector type and error type","χ²(18) = 238.31","< .001","Reject H0"
+"Native speaker status and predicted label","χ²(1) = 1070.26","< .001","Reject H0"
+"AI model type and prediction correctness","χ²(1) = 130.07","< .001","Reject H0"
